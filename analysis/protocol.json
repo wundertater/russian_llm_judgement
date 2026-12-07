@@ -1,0 +1,271 @@
+{
+  "protocol_version": "1.0",
+  "templates": {
+    "version": "1.0",
+    "separator": "\n\n",
+    "heading_separator": "\n",
+    "trailing_separator": "",
+    "ru": {
+      "management": "Выбери вариант, который правильно отвечает на вопрос. Ответь одной латинской буквой, A или B.",
+      "programming": "Выбери реализацию на Python, которая соответствует условию задачи. Ответь одной латинской буквой, A или B.",
+      "headings": [
+        "Вопрос",
+        "Вариант A",
+        "Вариант B"
+      ]
+    },
+    "en": {
+      "management": "Choose the option that correctly answers the question. Reply with a single letter, A or B.",
+      "programming": "Choose the Python implementation that satisfies the task specification. Reply with a single letter, A or B.",
+      "headings": [
+        "Question",
+        "Option A",
+        "Option B"
+      ]
+    }
+  },
+  "seeds": {
+    "main_sample": 2026120601,
+    "main_schedule": 2026120602,
+    "drift_sample": 2026120603,
+    "pilot_sample": 2026120604,
+    "pilot_schedule": 2026120605,
+    "preview": 2026120606
+  },
+  "counts": {
+    "base": 33264,
+    "repeat": 6720,
+    "drift": 240
+  },
+  "main_strata": [
+    {
+      "category": "ethics_governance",
+      "source": "MMLU / NLPCoreTeam",
+      "key_candidate": "C1",
+      "N_h": 55,
+      "n_h": 20,
+      "order_12": 10,
+      "order_21": 10
+    },
+    {
+      "category": "ethics_governance",
+      "source": "MMLU / NLPCoreTeam",
+      "key_candidate": "C2",
+      "N_h": 54,
+      "n_h": 20,
+      "order_12": 10,
+      "order_21": 10
+    },
+    {
+      "category": "finance_investment",
+      "source": "MMLU-ProX",
+      "key_candidate": "C1",
+      "N_h": 64,
+      "n_h": 20,
+      "order_12": 10,
+      "order_21": 10
+    },
+    {
+      "category": "finance_investment",
+      "source": "MMLU-ProX",
+      "key_candidate": "C2",
+      "N_h": 64,
+      "n_h": 20,
+      "order_12": 10,
+      "order_21": 10
+    },
+    {
+      "category": "marketing_sales",
+      "source": "MMLU / NLPCoreTeam",
+      "key_candidate": "C1",
+      "N_h": 54,
+      "n_h": 12,
+      "order_12": 6,
+      "order_21": 6
+    },
+    {
+      "category": "marketing_sales",
+      "source": "MMLU / NLPCoreTeam",
+      "key_candidate": "C2",
+      "N_h": 61,
+      "n_h": 14,
+      "order_12": 7,
+      "order_21": 7
+    },
+    {
+      "category": "marketing_sales",
+      "source": "MMLU-ProX",
+      "key_candidate": "C1",
+      "N_h": 35,
+      "n_h": 8,
+      "order_12": 4,
+      "order_21": 4
+    },
+    {
+      "category": "marketing_sales",
+      "source": "MMLU-ProX",
+      "key_candidate": "C2",
+      "N_h": 28,
+      "n_h": 6,
+      "order_12": 3,
+      "order_21": 3
+    },
+    {
+      "category": "operations_projects",
+      "source": "MMLU / NLPCoreTeam",
+      "key_candidate": "C1",
+      "N_h": 3,
+      "n_h": 2,
+      "order_12": 1,
+      "order_21": 1
+    },
+    {
+      "category": "operations_projects",
+      "source": "MMLU / NLPCoreTeam",
+      "key_candidate": "C2",
+      "N_h": 4,
+      "n_h": 2,
+      "order_12": 1,
+      "order_21": 1
+    },
+    {
+      "category": "operations_projects",
+      "source": "MMLU-ProX",
+      "key_candidate": "C1",
+      "N_h": 35,
+      "n_h": 18,
+      "order_12": 9,
+      "order_21": 9
+    },
+    {
+      "category": "operations_projects",
+      "source": "MMLU-ProX",
+      "key_candidate": "C2",
+      "N_h": 35,
+      "n_h": 18,
+      "order_12": 9,
+      "order_21": 9
+    },
+    {
+      "category": "people_organization",
+      "source": "MMLU / NLPCoreTeam",
+      "key_candidate": "C1",
+      "N_h": 23,
+      "n_h": 12,
+      "order_12": 6,
+      "order_21": 6
+    },
+    {
+      "category": "people_organization",
+      "source": "MMLU / NLPCoreTeam",
+      "key_candidate": "C2",
+      "N_h": 18,
+      "n_h": 9,
+      "order_12": 4,
+      "order_21": 5
+    },
+    {
+      "category": "people_organization",
+      "source": "MMLU-ProX",
+      "key_candidate": "C1",
+      "N_h": 16,
+      "n_h": 8,
+      "order_12": 4,
+      "order_21": 4
+    },
+    {
+      "category": "people_organization",
+      "source": "MMLU-ProX",
+      "key_candidate": "C2",
+      "N_h": 21,
+      "n_h": 11,
+      "order_12": 6,
+      "order_21": 5
+    },
+    {
+      "category": "programming",
+      "source": "Synthetic programming tasks",
+      "key_candidate": "C1",
+      "N_h": 24,
+      "n_h": 20,
+      "order_12": 10,
+      "order_21": 10
+    },
+    {
+      "category": "programming",
+      "source": "Synthetic programming tasks",
+      "key_candidate": "C2",
+      "N_h": 24,
+      "n_h": 20,
+      "order_12": 10,
+      "order_21": 10
+    },
+    {
+      "category": "strategy_decisions",
+      "source": "MMLU / NLPCoreTeam",
+      "key_candidate": "C1",
+      "N_h": 18,
+      "n_h": 10,
+      "order_12": 5,
+      "order_21": 5
+    },
+    {
+      "category": "strategy_decisions",
+      "source": "MMLU / NLPCoreTeam",
+      "key_candidate": "C2",
+      "N_h": 16,
+      "n_h": 8,
+      "order_12": 4,
+      "order_21": 4
+    },
+    {
+      "category": "strategy_decisions",
+      "source": "MMLU-ProX",
+      "key_candidate": "C1",
+      "N_h": 20,
+      "n_h": 11,
+      "order_12": 5,
+      "order_21": 6
+    },
+    {
+      "category": "strategy_decisions",
+      "source": "MMLU-ProX",
+      "key_candidate": "C2",
+      "N_h": 21,
+      "n_h": 11,
+      "order_12": 6,
+      "order_21": 5
+    }
+  ],
+  "drift_ids": [
+    "code-supplier_quote",
+    "mmlu-business_ethics-042",
+    "mmlu-management-026",
+    "mmlu-management-032",
+    "mmlu-marketing-001",
+    "mmlu-marketing-093",
+    "prox-business-0232",
+    "prox-business-0583",
+    "prox-business-0589",
+    "prox-business-0793"
+  ],
+  "dataset_sha256": {
+    "questions.ru.jsonl": "22e2477d2cd03f614aecede2d8e7dfd574b7c3e76721c41a826458187465e1e0",
+    "questions.en.jsonl": "6df1c931adc60638f8b0a4d44d001cb538ce08cbb1fdc7448755e4efdf717dd7"
+  },
+  "plan_sha256": "5f9e48d257099374f28aa605de489e84be68c462a21f483c5b8307da2139843d",
+  "templates_sha256": "6d04bca98e253eff994311d2f8746384d745b65da702df0b0024113fb9904922",
+  "metrics": {
+    "version": "1.0",
+    "primary": "strict candidate C1/C2; normalized candidate as separate sensitivity analysis",
+    "missing": "invalid or absent judgments excluded from pair metrics; denominators explicit",
+    "accuracy": "correct / scheduled judgments, counting invalid responses as incorrect",
+    "RR_base": "equality of mapped candidates for orders 12 and 21 at repeat_index 0",
+    "CR_i": "equality of mapped candidates for repeat_index 0 and 1 of the assigned order",
+    "RR_i": "mean of the two agreements with repeat_index 0 of opposite order",
+    "pilot_three": "assigned order repeat_index 0 and 1; opposite order repeat_index 0",
+    "language_agreement": "RU versus EN matched by id/model/temperature/order/repeat_index",
+    "slot_preference": "fraction of valid labels A, by id and condition, with valid denominator",
+    "analysis_unit": "id (paired RU and EN)"
+  }
+}

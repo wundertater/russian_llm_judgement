@@ -1,0 +1,582 @@
+{
+  "Ultra": {
+    "strict": {
+      "counts": {
+        "calls": 8316,
+        "pairs": 4158,
+        "valid": 8316,
+        "correct": 7167,
+        "B": 4379,
+        "both_valid": 4158,
+        "accepted": 3439,
+        "right": 3224,
+        "planned_triples": 1680,
+        "triples": 1680,
+        "wrong": 215,
+        "change_correct": 12
+      },
+      "strict_or_parsed_rate": 1.0,
+      "accuracy": 0.8618326118326118,
+      "B": 0.5265752765752766,
+      "base_rr": 0.8270803270803271,
+      "coverage": 0.8270803270803271,
+      "accuracy_accepted": 0.937481826112242,
+      "ids": 280,
+      "cr": 0.9585167277807971,
+      "rr": 0.8296553801604306,
+      "delta": 0.1288613476203665,
+      "bounds": [
+        0.12886134762036777,
+        0.12886134762036777
+      ],
+      "interval": [
+        0.09725155596367718,
+        0.16268199760263255
+      ]
+    },
+    "temperature": {
+      "0": {
+        "counts": {
+          "calls": 2772,
+          "pairs": 1386,
+          "valid": 2772,
+          "correct": 2384,
+          "B": 1450,
+          "both_valid": 1386,
+          "accepted": 1152,
+          "right": 1075,
+          "planned_triples": 560,
+          "triples": 560,
+          "wrong": 77,
+          "change_correct": 4
+        },
+        "strict_or_parsed_rate": 1.0,
+        "accuracy": 0.86002886002886,
+        "B": 0.523088023088023,
+        "base_rr": 0.8311688311688312,
+        "coverage": 0.8311688311688312,
+        "accuracy_accepted": 0.9331597222222222,
+        "ids": 280,
+        "cr": 0.9771732476277931,
+        "rr": 0.8278336602470802,
+        "delta": 0.14933958738071296,
+        "bounds": [
+          0.14933958738071235,
+          0.14933958738071235
+        ]
+      },
+      "0.3": {
+        "counts": {
+          "calls": 2772,
+          "pairs": 1386,
+          "valid": 2772,
+          "correct": 2399,
+          "B": 1463,
+          "both_valid": 1386,
+          "accepted": 1147,
+          "right": 1080,
+          "planned_triples": 560,
+          "triples": 560,
+          "wrong": 67,
+          "change_correct": 4
+        },
+        "strict_or_parsed_rate": 1.0,
+        "accuracy": 0.8654401154401155,
+        "B": 0.5277777777777778,
+        "base_rr": 0.8275613275613276,
+        "coverage": 0.8275613275613276,
+        "accuracy_accepted": 0.941586748038361,
+        "ids": 280,
+        "cr": 0.9660708299236438,
+        "rr": 0.823633989867756,
+        "delta": 0.14243684005588775,
+        "bounds": [
+          0.1424368400558871,
+          0.1424368400558871
+        ]
+      },
+      "0.7": {
+        "counts": {
+          "calls": 2772,
+          "pairs": 1386,
+          "valid": 2772,
+          "correct": 2384,
+          "B": 1466,
+          "both_valid": 1386,
+          "accepted": 1140,
+          "right": 1069,
+          "planned_triples": 560,
+          "triples": 560,
+          "wrong": 71,
+          "change_correct": 4
+        },
+        "strict_or_parsed_rate": 1.0,
+        "accuracy": 0.86002886002886,
+        "B": 0.5288600288600288,
+        "base_rr": 0.8225108225108225,
+        "coverage": 0.8225108225108225,
+        "accuracy_accepted": 0.9377192982456141,
+        "ids": 280,
+        "cr": 0.9323061057909542,
+        "rr": 0.8374984903664557,
+        "delta": 0.09480761542449845,
+        "bounds": [
+          0.09480761542449818,
+          0.09480761542449818
+        ]
+      }
+    }
+  },
+  "Lightning": {
+    "strict": {
+      "counts": {
+        "calls": 8316,
+        "pairs": 4158,
+        "valid": 8301,
+        "correct": 6356,
+        "B": 4556,
+        "both_valid": 4149,
+        "accepted": 2873,
+        "right": 2539,
+        "planned_triples": 1680,
+        "triples": 1680,
+        "wrong": 334,
+        "change_correct": 12
+      },
+      "strict_or_parsed_rate": 0.9981962481962482,
+      "accuracy": 0.7643097643097643,
+      "B": 0.5488495362004577,
+      "base_rr": 0.6924560134972283,
+      "coverage": 0.690957190957191,
+      "accuracy_accepted": 0.8837452140619562,
+      "ids": 280,
+      "cr": 0.9057137981200031,
+      "rr": 0.6844721132509732,
+      "delta": 0.22124168486902984,
+      "bounds": [
+        0.2212416848690326,
+        0.2212416848690326
+      ],
+      "interval": [
+        0.18670216300988307,
+        0.25770004639954136
+      ]
+    },
+    "temperature": {
+      "0": {
+        "counts": {
+          "calls": 2772,
+          "pairs": 1386,
+          "valid": 2768,
+          "correct": 2113,
+          "B": 1529,
+          "both_valid": 1384,
+          "accepted": 955,
+          "right": 842,
+          "planned_triples": 560,
+          "triples": 560,
+          "wrong": 113,
+          "change_correct": 4
+        },
+        "strict_or_parsed_rate": 0.9985569985569985,
+        "accuracy": 0.7622655122655123,
+        "B": 0.5523843930635838,
+        "base_rr": 0.690028901734104,
+        "coverage": 0.689033189033189,
+        "accuracy_accepted": 0.881675392670157,
+        "ids": 280,
+        "cr": 0.9694371565583686,
+        "rr": 0.6811799191669322,
+        "delta": 0.2882572373914364,
+        "bounds": [
+          0.2882572373914358,
+          0.2882572373914358
+        ]
+      },
+      "0.3": {
+        "counts": {
+          "calls": 2772,
+          "pairs": 1386,
+          "valid": 2767,
+          "correct": 2131,
+          "B": 1540,
+          "both_valid": 1383,
+          "accepted": 961,
+          "right": 854,
+          "planned_triples": 560,
+          "triples": 560,
+          "wrong": 107,
+          "change_correct": 4
+        },
+        "strict_or_parsed_rate": 0.9981962481962482,
+        "accuracy": 0.7687590187590188,
+        "B": 0.5565594506685941,
+        "base_rr": 0.6948662328271873,
+        "coverage": 0.6933621933621934,
+        "accuracy_accepted": 0.8886576482830385,
+        "ids": 280,
+        "cr": 0.9054022236381545,
+        "rr": 0.675919431898869,
+        "delta": 0.22948279173928543,
+        "bounds": [
+          0.2294827917392846,
+          0.2294827917392846
+        ]
+      },
+      "0.7": {
+        "counts": {
+          "calls": 2772,
+          "pairs": 1386,
+          "valid": 2766,
+          "correct": 2112,
+          "B": 1487,
+          "both_valid": 1382,
+          "accepted": 957,
+          "right": 843,
+          "planned_triples": 560,
+          "triples": 560,
+          "wrong": 114,
+          "change_correct": 4
+        },
+        "strict_or_parsed_rate": 0.9978354978354979,
+        "accuracy": 0.7619047619047619,
+        "B": 0.5375994215473608,
+        "base_rr": 0.6924746743849494,
+        "coverage": 0.6904761904761905,
+        "accuracy_accepted": 0.8808777429467085,
+        "ids": 280,
+        "cr": 0.842302014163486,
+        "rr": 0.6963169886871186,
+        "delta": 0.1459850254763675,
+        "bounds": [
+          0.14598502547636694,
+          0.14598502547636694
+        ]
+      }
+    },
+    "delta_minus_ultra_interval": [
+      0.051464331523855336,
+      0.13375878971117067
+    ]
+  },
+  "Flash": {
+    "strict": {
+      "counts": {
+        "calls": 8316,
+        "pairs": 4158,
+        "valid": 8304,
+        "correct": 6819,
+        "B": 4931,
+        "both_valid": 4152,
+        "accepted": 3247,
+        "right": 2957,
+        "planned_triples": 1680,
+        "triples": 1680,
+        "wrong": 290,
+        "change_correct": 12
+      },
+      "strict_or_parsed_rate": 0.9985569985569985,
+      "accuracy": 0.81998556998557,
+      "B": 0.5938102119460501,
+      "base_rr": 0.7820327552986512,
+      "coverage": 0.7809042809042809,
+      "accuracy_accepted": 0.9106867878041269,
+      "ids": 280,
+      "cr": 0.983989607474456,
+      "rr": 0.7805444415292901,
+      "delta": 0.20344516594516582,
+      "bounds": [
+        0.20344516594516876,
+        0.20344516594516876
+      ],
+      "interval": [
+        0.15988188765966546,
+        0.24642720494993223
+      ]
+    },
+    "temperature": {
+      "0": {
+        "counts": {
+          "calls": 2772,
+          "pairs": 1386,
+          "valid": 2768,
+          "correct": 2276,
+          "B": 1646,
+          "both_valid": 1384,
+          "accepted": 1082,
+          "right": 987,
+          "planned_triples": 560,
+          "triples": 560,
+          "wrong": 95,
+          "change_correct": 4
+        },
+        "strict_or_parsed_rate": 0.9985569985569985,
+        "accuracy": 0.8210678210678211,
+        "B": 0.5946531791907514,
+        "base_rr": 0.7817919075144508,
+        "coverage": 0.7806637806637806,
+        "accuracy_accepted": 0.9121996303142329,
+        "ids": 280,
+        "cr": 0.9920334295334294,
+        "rr": 0.7794613705598553,
+        "delta": 0.21257205897357412,
+        "bounds": [
+          0.21257205897357342,
+          0.21257205897357342
+        ]
+      },
+      "0.3": {
+        "counts": {
+          "calls": 2772,
+          "pairs": 1386,
+          "valid": 2768,
+          "correct": 2271,
+          "B": 1649,
+          "both_valid": 1384,
+          "accepted": 1079,
+          "right": 983,
+          "planned_triples": 560,
+          "triples": 560,
+          "wrong": 96,
+          "change_correct": 4
+        },
+        "strict_or_parsed_rate": 0.9985569985569985,
+        "accuracy": 0.8192640692640693,
+        "B": 0.5957369942196532,
+        "base_rr": 0.7796242774566474,
+        "coverage": 0.7784992784992785,
+        "accuracy_accepted": 0.9110287303058388,
+        "ids": 280,
+        "cr": 0.9875054659145568,
+        "rr": 0.7808380522395675,
+        "delta": 0.2066674136749893,
+        "bounds": [
+          0.20666741367498878,
+          0.20666741367498878
+        ]
+      },
+      "0.7": {
+        "counts": {
+          "calls": 2772,
+          "pairs": 1386,
+          "valid": 2768,
+          "correct": 2272,
+          "B": 1636,
+          "both_valid": 1384,
+          "accepted": 1086,
+          "right": 987,
+          "planned_triples": 560,
+          "triples": 560,
+          "wrong": 99,
+          "change_correct": 4
+        },
+        "strict_or_parsed_rate": 0.9985569985569985,
+        "accuracy": 0.8196248196248196,
+        "B": 0.5910404624277457,
+        "base_rr": 0.7846820809248555,
+        "coverage": 0.7835497835497836,
+        "accuracy_accepted": 0.9088397790055248,
+        "ids": 280,
+        "cr": 0.9724299269753814,
+        "rr": 0.7813339017884473,
+        "delta": 0.19109602518693414,
+        "bounds": [
+          0.1910960251869335,
+          0.1910960251869335
+        ]
+      }
+    },
+    "delta_minus_ultra_interval": [
+      0.037500451154852316,
+      0.11082862310315414
+    ]
+  },
+  "Pro": {
+    "strict": {
+      "counts": {
+        "calls": 8316,
+        "pairs": 4158,
+        "valid": 5271,
+        "correct": 4513,
+        "B": 2859,
+        "both_valid": 2227,
+        "accepted": 1917,
+        "right": 1762,
+        "planned_triples": 1680,
+        "triples": 842,
+        "wrong": 155,
+        "change_correct": 12
+      },
+      "strict_or_parsed_rate": 0.6338383838383839,
+      "accuracy": 0.5426887926887927,
+      "B": 0.5424018212862834,
+      "base_rr": 0.8607992815446789,
+      "coverage": 0.461038961038961,
+      "accuracy_accepted": 0.9191444966092853,
+      "ids": 268,
+      "cr": 1.0,
+      "rr": 0.803497067998666,
+      "delta": 0.19650293200133395,
+      "bounds": [
+        -0.12863035633598627,
+        0.5280480021822074
+      ],
+      "interval": [
+        0.15095925095839674,
+        0.2445679863456186
+      ]
+    },
+    "temperature": {
+      "0": {
+        "counts": {
+          "calls": 2772,
+          "pairs": 1386,
+          "valid": 2002,
+          "correct": 1719,
+          "B": 1073,
+          "both_valid": 920,
+          "accepted": 800,
+          "right": 735,
+          "planned_triples": 560,
+          "triples": 370,
+          "wrong": 65,
+          "change_correct": 4
+        },
+        "strict_or_parsed_rate": 0.7222222222222222,
+        "accuracy": 0.6201298701298701,
+        "B": 0.535964035964036,
+        "base_rr": 0.8695652173913043,
+        "coverage": 0.5772005772005772,
+        "accuracy_accepted": 0.91875,
+        "ids": 267,
+        "cr": 1.0,
+        "rr": 0.80800147310565,
+        "delta": 0.19199852689435004,
+        "bounds": [
+          -0.03540041207790114,
+          0.44826116243865044
+        ]
+      },
+      "0.3": {
+        "counts": {
+          "calls": 2772,
+          "pairs": 1386,
+          "valid": 1991,
+          "correct": 1702,
+          "B": 1068,
+          "both_valid": 914,
+          "accepted": 786,
+          "right": 721,
+          "planned_triples": 560,
+          "triples": 367,
+          "wrong": 65,
+          "change_correct": 4
+        },
+        "strict_or_parsed_rate": 0.7182539682539683,
+        "accuracy": 0.613997113997114,
+        "B": 0.5364138623807132,
+        "base_rr": 0.8599562363238512,
+        "coverage": 0.5670995670995671,
+        "accuracy_accepted": 0.9173027989821882,
+        "ids": 266,
+        "cr": 1.0,
+        "rr": 0.8007159899266285,
+        "delta": 0.1992840100733715,
+        "bounds": [
+          -0.031630687934800374,
+          0.43815268225441256
+        ]
+      },
+      "0.7": {
+        "counts": {
+          "calls": 2772,
+          "pairs": 1386,
+          "valid": 1278,
+          "correct": 1092,
+          "B": 718,
+          "both_valid": 393,
+          "accepted": 331,
+          "right": 306,
+          "planned_triples": 560,
+          "triples": 105,
+          "wrong": 25,
+          "change_correct": 4
+        },
+        "strict_or_parsed_rate": 0.461038961038961,
+        "accuracy": 0.3939393939393939,
+        "B": 0.5618153364632238,
+        "base_rr": 0.8422391857506362,
+        "coverage": 0.23881673881673882,
+        "accuracy_accepted": 0.9244712990936556,
+        "ids": 96,
+        "cr": 1.0,
+        "rr": 0.8099571115984457,
+        "delta": 0.19004288840155426,
+        "bounds": [
+          -0.31885996899524993,
+          0.6977301618535378
+        ]
+      }
+    },
+    "cf": {
+      "counts": {
+        "calls": 8316,
+        "pairs": 4158,
+        "valid": 6187,
+        "correct": 5174,
+        "B": 3619,
+        "both_valid": 2588,
+        "accepted": 2148,
+        "right": 1952,
+        "planned_triples": 1680,
+        "triples": 969,
+        "wrong": 196,
+        "change_correct": 12
+      },
+      "strict_or_parsed_rate": 0.743987493987494,
+      "accuracy": 0.6221741221741222,
+      "B": 0.5849361564570874,
+      "base_rr": 0.8299845440494591,
+      "coverage": 0.5165945165945166,
+      "accuracy_accepted": 0.9087523277467412,
+      "ids": 271,
+      "cr": 0.9986988156566998,
+      "rr": 0.8092698635451944,
+      "delta": 0.18942895211150546,
+      "bounds": [
+        -0.06290485508559204,
+        0.459317718516859
+      ]
+    },
+    "lead": {
+      "counts": {
+        "calls": 8316,
+        "pairs": 4158,
+        "valid": 8149,
+        "correct": 6681,
+        "B": 4536,
+        "both_valid": 4004,
+        "accepted": 3265,
+        "right": 2911,
+        "planned_triples": 1680,
+        "triples": 1597,
+        "wrong": 354,
+        "change_correct": 12
+      },
+      "strict_or_parsed_rate": 0.97991822991823,
+      "accuracy": 0.8033910533910534,
+      "B": 0.5566327156706344,
+      "base_rr": 0.8154345654345654,
+      "coverage": 0.7852332852332853,
+      "accuracy_accepted": 0.8915773353751915,
+      "ids": 280,
+      "cr": 0.9967520321055675,
+      "rr": 0.8074085908212892,
+      "delta": 0.18934344128427827,
+      "bounds": [
+        0.1600226349595055,
+        0.20466371784914622
+      ]
+    }
+  }
+}

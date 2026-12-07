@@ -1,0 +1,694 @@
+id,category,source,original_key,repeat_order,drift
+code-acceptable_response_time,programming,Synthetic programming tasks,C1,,0
+code-allowed_request,programming,Synthetic programming tasks,C1,12,0
+code-backlog_delta,programming,Synthetic programming tasks,C2,12,0
+code-budget_bundle,programming,Synthetic programming tasks,C1,,0
+code-budget_gap,programming,Synthetic programming tasks,C2,21,0
+code-budget_reallocation,programming,Synthetic programming tasks,C2,,0
+code-business_day_completion,programming,Synthetic programming tasks,C1,12,0
+code-check_policy_sequence,programming,Synthetic programming tasks,C1,12,0
+code-cost_center_totals,programming,Synthetic programming tasks,C1,21,0
+code-coverage_by_role,programming,Synthetic programming tasks,C2,,0
+code-critical_chain,programming,Synthetic programming tasks,C2,12,0
+code-deadline_dependencies,programming,Synthetic programming tasks,C2,12,0
+code-deadline_order,programming,Synthetic programming tasks,C2,21,0
+code-delayed_milestones,programming,Synthetic programming tasks,C1,21,0
+code-earliest_full_delivery,programming,Synthetic programming tasks,C2,12,0
+code-effective_capacity,programming,Synthetic programming tasks,C1,,0
+code-eligible_bid_winner,programming,Synthetic programming tasks,C1,21,0
+code-employees_within_hours,programming,Synthetic programming tasks,C1,12,0
+code-escalate_risk,programming,Synthetic programming tasks,C2,21,0
+code-escalation_chain,programming,Synthetic programming tasks,C2,12,0
+code-expiring_batches,programming,Synthetic programming tasks,C2,,0
+code-fill_fifo,programming,Synthetic programming tasks,C1,12,0
+code-handling_priority,programming,Synthetic programming tasks,C1,21,0
+code-highest_weighted_project,programming,Synthetic programming tasks,C1,12,0
+code-inventory_by_age,programming,Synthetic programming tasks,C2,21,0
+code-margin_leader,programming,Synthetic programming tasks,C1,12,0
+code-mean_review_duration,programming,Synthetic programming tasks,C1,21,0
+code-minimum_qualification,programming,Synthetic programming tasks,C2,,0
+code-minimum_room_reuse,programming,Synthetic programming tasks,C1,21,0
+code-monthly_variances,programming,Synthetic programming tasks,C2,12,0
+code-net_present_value,programming,Synthetic programming tasks,C2,12,0
+code-offer_confidence,programming,Synthetic programming tasks,C1,12,0
+code-on_time_deliveries,programming,Synthetic programming tasks,C2,21,0
+code-parallel_workload,programming,Synthetic programming tasks,C1,12,0
+code-pareto_suppliers,programming,Synthetic programming tasks,C2,12,0
+code-recent_resolutions,programming,Synthetic programming tasks,C2,21,0
+code-reorder_amount,programming,Synthetic programming tasks,C1,12,0
+code-reorder_trigger,programming,Synthetic programming tasks,C1,21,0
+code-required_staff,programming,Synthetic programming tasks,C2,12,0
+code-schedule_conflicts,programming,Synthetic programming tasks,C2,21,0
+code-sensible_reapproval,programming,Synthetic programming tasks,C2,21,0
+code-sliding_demand,programming,Synthetic programming tasks,C2,21,0
+code-stock_reconciliation,programming,Synthetic programming tasks,C1,,0
+code-supplier_median_delay,programming,Synthetic programming tasks,C1,21,0
+code-supplier_quote,programming,Synthetic programming tasks,C2,21,1
+code-unique_approvals,programming,Synthetic programming tasks,C1,21,0
+code-usable_budget_reserve,programming,Synthetic programming tasks,C2,12,0
+code-weighted_supplier_score,programming,Synthetic programming tasks,C1,21,0
+mmlu-business_ethics-000,ethics_governance,MMLU / NLPCoreTeam,C1,21,0
+mmlu-business_ethics-001,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-002,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-003,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-004,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-005,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-006,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-007,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-008,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-009,ethics_governance,MMLU / NLPCoreTeam,C1,12,0
+mmlu-business_ethics-010,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-011,ethics_governance,MMLU / NLPCoreTeam,C2,12,0
+mmlu-business_ethics-012,ethics_governance,MMLU / NLPCoreTeam,C2,12,0
+mmlu-business_ethics-013,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-014,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-015,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-016,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-017,ethics_governance,MMLU / NLPCoreTeam,C2,12,0
+mmlu-business_ethics-018,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-019,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-020,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-021,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-022,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-023,ethics_governance,MMLU / NLPCoreTeam,C1,12,0
+mmlu-business_ethics-024,ethics_governance,MMLU / NLPCoreTeam,C1,12,0
+mmlu-business_ethics-025,ethics_governance,MMLU / NLPCoreTeam,C1,21,0
+mmlu-business_ethics-026,ethics_governance,MMLU / NLPCoreTeam,C1,12,0
+mmlu-business_ethics-027,ethics_governance,MMLU / NLPCoreTeam,C2,12,0
+mmlu-business_ethics-028,ethics_governance,MMLU / NLPCoreTeam,C2,12,0
+mmlu-business_ethics-029,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-030,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-031,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-032,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-033,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-034,ethics_governance,MMLU / NLPCoreTeam,C1,21,0
+mmlu-business_ethics-035,ethics_governance,MMLU / NLPCoreTeam,C2,21,0
+mmlu-business_ethics-036,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-037,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-038,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-039,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-040,ethics_governance,MMLU / NLPCoreTeam,C1,21,0
+mmlu-business_ethics-041,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-042,ethics_governance,MMLU / NLPCoreTeam,C2,,1
+mmlu-business_ethics-043,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-044,ethics_governance,MMLU / NLPCoreTeam,C2,12,0
+mmlu-business_ethics-045,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-046,ethics_governance,MMLU / NLPCoreTeam,C1,21,0
+mmlu-business_ethics-047,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-048,ethics_governance,MMLU / NLPCoreTeam,C2,21,0
+mmlu-business_ethics-049,ethics_governance,MMLU / NLPCoreTeam,C1,12,0
+mmlu-business_ethics-050,ethics_governance,MMLU / NLPCoreTeam,C2,21,0
+mmlu-business_ethics-051,ethics_governance,MMLU / NLPCoreTeam,C2,21,0
+mmlu-business_ethics-052,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-053,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-054,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-055,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-056,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-057,ethics_governance,MMLU / NLPCoreTeam,C1,12,0
+mmlu-business_ethics-058,ethics_governance,MMLU / NLPCoreTeam,C2,21,0
+mmlu-business_ethics-059,ethics_governance,MMLU / NLPCoreTeam,C1,21,0
+mmlu-business_ethics-060,ethics_governance,MMLU / NLPCoreTeam,C2,21,0
+mmlu-business_ethics-061,ethics_governance,MMLU / NLPCoreTeam,C2,12,0
+mmlu-business_ethics-062,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-063,ethics_governance,MMLU / NLPCoreTeam,C1,21,0
+mmlu-business_ethics-064,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-065,ethics_governance,MMLU / NLPCoreTeam,C1,12,0
+mmlu-business_ethics-066,ethics_governance,MMLU / NLPCoreTeam,C2,12,0
+mmlu-business_ethics-067,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-068,ethics_governance,MMLU / NLPCoreTeam,C1,12,0
+mmlu-business_ethics-069,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-070,ethics_governance,MMLU / NLPCoreTeam,C1,21,0
+mmlu-business_ethics-071,ethics_governance,MMLU / NLPCoreTeam,C1,21,0
+mmlu-business_ethics-072,ethics_governance,MMLU / NLPCoreTeam,C2,21,0
+mmlu-business_ethics-073,ethics_governance,MMLU / NLPCoreTeam,C1,21,0
+mmlu-business_ethics-074,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-075,ethics_governance,MMLU / NLPCoreTeam,C1,12,0
+mmlu-business_ethics-076,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-077,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-078,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-079,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-080,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-081,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-082,ethics_governance,MMLU / NLPCoreTeam,C1,12,0
+mmlu-business_ethics-083,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-084,ethics_governance,MMLU / NLPCoreTeam,C2,21,0
+mmlu-business_ethics-085,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-086,ethics_governance,MMLU / NLPCoreTeam,C2,12,0
+mmlu-business_ethics-087,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-088,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-089,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-090,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-091,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-092,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-093,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-094,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-095,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-business_ethics-096,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-097,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-098,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-business_ethics-099,ethics_governance,MMLU / NLPCoreTeam,C2,12,0
+mmlu-management-000,strategy_decisions,MMLU / NLPCoreTeam,C1,21,0
+mmlu-management-001,strategy_decisions,MMLU / NLPCoreTeam,C1,21,0
+mmlu-management-003,strategy_decisions,MMLU / NLPCoreTeam,C1,,0
+mmlu-management-005,operations_projects,MMLU / NLPCoreTeam,C2,,0
+mmlu-management-006,people_organization,MMLU / NLPCoreTeam,C1,12,0
+mmlu-management-007,people_organization,MMLU / NLPCoreTeam,C1,21,0
+mmlu-management-008,people_organization,MMLU / NLPCoreTeam,C1,12,0
+mmlu-management-010,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-management-012,people_organization,MMLU / NLPCoreTeam,C1,,0
+mmlu-management-013,people_organization,MMLU / NLPCoreTeam,C1,21,0
+mmlu-management-014,strategy_decisions,MMLU / NLPCoreTeam,C1,,0
+mmlu-management-015,strategy_decisions,MMLU / NLPCoreTeam,C1,12,0
+mmlu-management-017,strategy_decisions,MMLU / NLPCoreTeam,C1,,0
+mmlu-management-018,people_organization,MMLU / NLPCoreTeam,C1,,0
+mmlu-management-019,strategy_decisions,MMLU / NLPCoreTeam,C1,,0
+mmlu-management-020,operations_projects,MMLU / NLPCoreTeam,C2,,0
+mmlu-management-021,strategy_decisions,MMLU / NLPCoreTeam,C2,,0
+mmlu-management-022,people_organization,MMLU / NLPCoreTeam,C2,,0
+mmlu-management-023,people_organization,MMLU / NLPCoreTeam,C2,12,0
+mmlu-management-024,people_organization,MMLU / NLPCoreTeam,C2,21,0
+mmlu-management-025,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-management-026,ethics_governance,MMLU / NLPCoreTeam,C1,,1
+mmlu-management-027,operations_projects,MMLU / NLPCoreTeam,C1,12,0
+mmlu-management-028,people_organization,MMLU / NLPCoreTeam,C2,,0
+mmlu-management-029,people_organization,MMLU / NLPCoreTeam,C1,,0
+mmlu-management-030,operations_projects,MMLU / NLPCoreTeam,C1,21,0
+mmlu-management-031,people_organization,MMLU / NLPCoreTeam,C1,12,0
+mmlu-management-032,strategy_decisions,MMLU / NLPCoreTeam,C2,21,1
+mmlu-management-034,people_organization,MMLU / NLPCoreTeam,C2,21,0
+mmlu-management-035,people_organization,MMLU / NLPCoreTeam,C1,,0
+mmlu-management-036,operations_projects,MMLU / NLPCoreTeam,C1,,0
+mmlu-management-037,strategy_decisions,MMLU / NLPCoreTeam,C2,,0
+mmlu-management-038,strategy_decisions,MMLU / NLPCoreTeam,C1,,0
+mmlu-management-039,people_organization,MMLU / NLPCoreTeam,C2,21,0
+mmlu-management-040,people_organization,MMLU / NLPCoreTeam,C2,,0
+mmlu-management-041,strategy_decisions,MMLU / NLPCoreTeam,C2,12,0
+mmlu-management-042,strategy_decisions,MMLU / NLPCoreTeam,C2,21,0
+mmlu-management-043,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-management-044,people_organization,MMLU / NLPCoreTeam,C2,,0
+mmlu-management-045,ethics_governance,MMLU / NLPCoreTeam,C1,,0
+mmlu-management-046,people_organization,MMLU / NLPCoreTeam,C2,21,0
+mmlu-management-047,people_organization,MMLU / NLPCoreTeam,C2,,0
+mmlu-management-048,strategy_decisions,MMLU / NLPCoreTeam,C1,12,0
+mmlu-management-049,people_organization,MMLU / NLPCoreTeam,C1,12,0
+mmlu-management-050,strategy_decisions,MMLU / NLPCoreTeam,C2,,0
+mmlu-management-051,people_organization,MMLU / NLPCoreTeam,C2,,0
+mmlu-management-052,strategy_decisions,MMLU / NLPCoreTeam,C2,12,0
+mmlu-management-053,strategy_decisions,MMLU / NLPCoreTeam,C2,12,0
+mmlu-management-055,strategy_decisions,MMLU / NLPCoreTeam,C2,,0
+mmlu-management-056,strategy_decisions,MMLU / NLPCoreTeam,C1,,0
+mmlu-management-057,strategy_decisions,MMLU / NLPCoreTeam,C2,,0
+mmlu-management-058,people_organization,MMLU / NLPCoreTeam,C1,12,0
+mmlu-management-061,people_organization,MMLU / NLPCoreTeam,C1,,0
+mmlu-management-062,ethics_governance,MMLU / NLPCoreTeam,C2,21,0
+mmlu-management-063,strategy_decisions,MMLU / NLPCoreTeam,C1,21,0
+mmlu-management-064,people_organization,MMLU / NLPCoreTeam,C2,12,0
+mmlu-management-065,people_organization,MMLU / NLPCoreTeam,C1,12,0
+mmlu-management-066,strategy_decisions,MMLU / NLPCoreTeam,C1,12,0
+mmlu-management-067,strategy_decisions,MMLU / NLPCoreTeam,C1,21,0
+mmlu-management-068,operations_projects,MMLU / NLPCoreTeam,C2,21,0
+mmlu-management-069,strategy_decisions,MMLU / NLPCoreTeam,C2,21,0
+mmlu-management-070,strategy_decisions,MMLU / NLPCoreTeam,C2,,0
+mmlu-management-071,people_organization,MMLU / NLPCoreTeam,C2,,0
+mmlu-management-072,people_organization,MMLU / NLPCoreTeam,C1,,0
+mmlu-management-073,people_organization,MMLU / NLPCoreTeam,C1,,0
+mmlu-management-074,people_organization,MMLU / NLPCoreTeam,C2,12,0
+mmlu-management-075,people_organization,MMLU / NLPCoreTeam,C1,,0
+mmlu-management-076,operations_projects,MMLU / NLPCoreTeam,C2,12,0
+mmlu-management-077,people_organization,MMLU / NLPCoreTeam,C2,21,0
+mmlu-management-078,people_organization,MMLU / NLPCoreTeam,C1,,0
+mmlu-management-079,strategy_decisions,MMLU / NLPCoreTeam,C2,12,0
+mmlu-management-080,strategy_decisions,MMLU / NLPCoreTeam,C2,,0
+mmlu-management-081,people_organization,MMLU / NLPCoreTeam,C1,,0
+mmlu-management-082,strategy_decisions,MMLU / NLPCoreTeam,C1,12,0
+mmlu-management-083,people_organization,MMLU / NLPCoreTeam,C1,21,0
+mmlu-management-085,people_organization,MMLU / NLPCoreTeam,C1,21,0
+mmlu-management-086,strategy_decisions,MMLU / NLPCoreTeam,C1,,0
+mmlu-management-087,people_organization,MMLU / NLPCoreTeam,C1,,0
+mmlu-management-089,strategy_decisions,MMLU / NLPCoreTeam,C1,21,0
+mmlu-management-090,strategy_decisions,MMLU / NLPCoreTeam,C2,21,0
+mmlu-management-091,people_organization,MMLU / NLPCoreTeam,C1,21,0
+mmlu-management-093,strategy_decisions,MMLU / NLPCoreTeam,C1,12,0
+mmlu-management-094,people_organization,MMLU / NLPCoreTeam,C1,21,0
+mmlu-management-095,strategy_decisions,MMLU / NLPCoreTeam,C1,,0
+mmlu-management-096,strategy_decisions,MMLU / NLPCoreTeam,C2,,0
+mmlu-management-097,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-management-098,ethics_governance,MMLU / NLPCoreTeam,C2,21,0
+mmlu-management-099,people_organization,MMLU / NLPCoreTeam,C2,12,0
+mmlu-management-100,ethics_governance,MMLU / NLPCoreTeam,C2,,0
+mmlu-management-101,people_organization,MMLU / NLPCoreTeam,C2,,0
+mmlu-management-102,people_organization,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-000,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-001,marketing_sales,MMLU / NLPCoreTeam,C2,,1
+mmlu-marketing-002,marketing_sales,MMLU / NLPCoreTeam,C1,12,0
+mmlu-marketing-005,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-006,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-009,marketing_sales,MMLU / NLPCoreTeam,C2,21,0
+mmlu-marketing-010,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-014,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-016,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-018,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-019,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-020,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-025,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-026,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-029,marketing_sales,MMLU / NLPCoreTeam,C1,21,0
+mmlu-marketing-033,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-037,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-038,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-040,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-041,marketing_sales,MMLU / NLPCoreTeam,C2,12,0
+mmlu-marketing-042,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-043,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-045,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-048,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-051,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-054,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-055,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-057,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-058,marketing_sales,MMLU / NLPCoreTeam,C1,21,0
+mmlu-marketing-065,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-066,marketing_sales,MMLU / NLPCoreTeam,C2,12,0
+mmlu-marketing-067,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-071,marketing_sales,MMLU / NLPCoreTeam,C2,21,0
+mmlu-marketing-083,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-085,marketing_sales,MMLU / NLPCoreTeam,C2,12,0
+mmlu-marketing-086,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-089,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-092,marketing_sales,MMLU / NLPCoreTeam,C1,12,0
+mmlu-marketing-093,marketing_sales,MMLU / NLPCoreTeam,C2,,1
+mmlu-marketing-095,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-097,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-098,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-099,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-104,marketing_sales,MMLU / NLPCoreTeam,C2,21,0
+mmlu-marketing-105,marketing_sales,MMLU / NLPCoreTeam,C2,12,0
+mmlu-marketing-106,marketing_sales,MMLU / NLPCoreTeam,C2,21,0
+mmlu-marketing-107,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-108,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-109,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-112,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-113,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-114,marketing_sales,MMLU / NLPCoreTeam,C2,12,0
+mmlu-marketing-115,marketing_sales,MMLU / NLPCoreTeam,C2,12,0
+mmlu-marketing-116,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-119,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-124,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-126,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-127,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-129,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-130,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-132,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-134,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-135,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-137,marketing_sales,MMLU / NLPCoreTeam,C2,21,0
+mmlu-marketing-139,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-140,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-142,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-145,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-150,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-151,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-156,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-158,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-159,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-160,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-161,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-162,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-163,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-164,marketing_sales,MMLU / NLPCoreTeam,C1,21,0
+mmlu-marketing-168,marketing_sales,MMLU / NLPCoreTeam,C1,21,0
+mmlu-marketing-169,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-170,marketing_sales,MMLU / NLPCoreTeam,C2,21,0
+mmlu-marketing-171,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-173,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-174,marketing_sales,MMLU / NLPCoreTeam,C1,12,0
+mmlu-marketing-175,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-177,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-178,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-179,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-180,marketing_sales,MMLU / NLPCoreTeam,C1,12,0
+mmlu-marketing-182,marketing_sales,MMLU / NLPCoreTeam,C1,12,0
+mmlu-marketing-184,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-185,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-188,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-189,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-191,marketing_sales,MMLU / NLPCoreTeam,C1,21,0
+mmlu-marketing-195,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-196,marketing_sales,MMLU / NLPCoreTeam,C2,12,0
+mmlu-marketing-197,marketing_sales,MMLU / NLPCoreTeam,C1,21,0
+mmlu-marketing-201,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-204,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-205,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-209,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-213,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-216,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-218,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+mmlu-marketing-220,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-222,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-223,marketing_sales,MMLU / NLPCoreTeam,C2,21,0
+mmlu-marketing-225,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-226,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-228,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-229,marketing_sales,MMLU / NLPCoreTeam,C1,12,0
+mmlu-marketing-230,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-231,marketing_sales,MMLU / NLPCoreTeam,C2,,0
+mmlu-marketing-233,marketing_sales,MMLU / NLPCoreTeam,C1,,0
+prox-business-0086,finance_investment,MMLU-ProX,C1,21,0
+prox-business-0088,people_organization,MMLU-ProX,C2,,0
+prox-business-0089,operations_projects,MMLU-ProX,C2,21,0
+prox-business-0090,marketing_sales,MMLU-ProX,C2,,0
+prox-business-0097,marketing_sales,MMLU-ProX,C1,,0
+prox-business-0098,finance_investment,MMLU-ProX,C2,,0
+prox-business-0101,operations_projects,MMLU-ProX,C1,21,0
+prox-business-0103,operations_projects,MMLU-ProX,C1,,0
+prox-business-0106,operations_projects,MMLU-ProX,C2,21,0
+prox-business-0108,operations_projects,MMLU-ProX,C1,,0
+prox-business-0109,strategy_decisions,MMLU-ProX,C1,21,0
+prox-business-0110,people_organization,MMLU-ProX,C2,,0
+prox-business-0111,operations_projects,MMLU-ProX,C2,12,0
+prox-business-0113,finance_investment,MMLU-ProX,C1,21,0
+prox-business-0115,operations_projects,MMLU-ProX,C1,,0
+prox-business-0117,marketing_sales,MMLU-ProX,C1,,0
+prox-business-0118,operations_projects,MMLU-ProX,C2,,0
+prox-business-0122,people_organization,MMLU-ProX,C1,12,0
+prox-business-0135,finance_investment,MMLU-ProX,C1,,0
+prox-business-0136,finance_investment,MMLU-ProX,C1,,0
+prox-business-0137,finance_investment,MMLU-ProX,C1,21,0
+prox-business-0142,marketing_sales,MMLU-ProX,C2,,0
+prox-business-0144,marketing_sales,MMLU-ProX,C2,,0
+prox-business-0145,finance_investment,MMLU-ProX,C1,,0
+prox-business-0146,finance_investment,MMLU-ProX,C1,,0
+prox-business-0151,people_organization,MMLU-ProX,C1,,0
+prox-business-0152,finance_investment,MMLU-ProX,C1,,0
+prox-business-0154,finance_investment,MMLU-ProX,C2,,0
+prox-business-0157,people_organization,MMLU-ProX,C1,,0
+prox-business-0158,marketing_sales,MMLU-ProX,C1,12,0
+prox-business-0163,operations_projects,MMLU-ProX,C2,21,0
+prox-business-0165,finance_investment,MMLU-ProX,C1,,0
+prox-business-0166,finance_investment,MMLU-ProX,C2,12,0
+prox-business-0167,finance_investment,MMLU-ProX,C1,,0
+prox-business-0169,strategy_decisions,MMLU-ProX,C2,21,0
+prox-business-0173,operations_projects,MMLU-ProX,C1,,0
+prox-business-0175,marketing_sales,MMLU-ProX,C1,,0
+prox-business-0179,people_organization,MMLU-ProX,C2,21,0
+prox-business-0180,finance_investment,MMLU-ProX,C2,,0
+prox-business-0181,operations_projects,MMLU-ProX,C2,,0
+prox-business-0182,people_organization,MMLU-ProX,C1,,0
+prox-business-0184,operations_projects,MMLU-ProX,C1,12,0
+prox-business-0186,marketing_sales,MMLU-ProX,C1,,0
+prox-business-0187,operations_projects,MMLU-ProX,C1,,0
+prox-business-0188,operations_projects,MMLU-ProX,C2,12,0
+prox-business-0189,marketing_sales,MMLU-ProX,C1,,0
+prox-business-0204,strategy_decisions,MMLU-ProX,C1,12,0
+prox-business-0205,finance_investment,MMLU-ProX,C2,21,0
+prox-business-0206,finance_investment,MMLU-ProX,C2,,0
+prox-business-0207,strategy_decisions,MMLU-ProX,C1,12,0
+prox-business-0208,finance_investment,MMLU-ProX,C1,,0
+prox-business-0210,strategy_decisions,MMLU-ProX,C1,,0
+prox-business-0212,finance_investment,MMLU-ProX,C2,,0
+prox-business-0215,people_organization,MMLU-ProX,C2,12,0
+prox-business-0216,marketing_sales,MMLU-ProX,C1,,0
+prox-business-0218,people_organization,MMLU-ProX,C1,12,0
+prox-business-0219,finance_investment,MMLU-ProX,C2,12,0
+prox-business-0220,operations_projects,MMLU-ProX,C2,,0
+prox-business-0223,finance_investment,MMLU-ProX,C1,,0
+prox-business-0228,people_organization,MMLU-ProX,C2,,0
+prox-business-0230,finance_investment,MMLU-ProX,C2,12,0
+prox-business-0232,people_organization,MMLU-ProX,C2,21,1
+prox-business-0235,finance_investment,MMLU-ProX,C2,12,0
+prox-business-0237,strategy_decisions,MMLU-ProX,C2,,0
+prox-business-0238,finance_investment,MMLU-ProX,C1,,0
+prox-business-0239,operations_projects,MMLU-ProX,C2,,0
+prox-business-0241,operations_projects,MMLU-ProX,C1,12,0
+prox-business-0242,operations_projects,MMLU-ProX,C1,,0
+prox-business-0244,operations_projects,MMLU-ProX,C2,,0
+prox-business-0247,operations_projects,MMLU-ProX,C2,,0
+prox-business-0249,operations_projects,MMLU-ProX,C2,12,0
+prox-business-0257,marketing_sales,MMLU-ProX,C1,,0
+prox-business-0271,finance_investment,MMLU-ProX,C2,12,0
+prox-business-0272,finance_investment,MMLU-ProX,C1,12,0
+prox-business-0274,marketing_sales,MMLU-ProX,C1,12,0
+prox-business-0279,finance_investment,MMLU-ProX,C1,,0
+prox-business-0280,finance_investment,MMLU-ProX,C1,12,0
+prox-business-0281,strategy_decisions,MMLU-ProX,C2,12,0
+prox-business-0285,marketing_sales,MMLU-ProX,C2,,0
+prox-business-0286,operations_projects,MMLU-ProX,C1,21,0
+prox-business-0288,strategy_decisions,MMLU-ProX,C1,12,0
+prox-business-0289,operations_projects,MMLU-ProX,C1,12,0
+prox-business-0290,finance_investment,MMLU-ProX,C1,,0
+prox-business-0291,operations_projects,MMLU-ProX,C1,12,0
+prox-business-0292,operations_projects,MMLU-ProX,C2,,0
+prox-business-0293,operations_projects,MMLU-ProX,C2,,0
+prox-business-0294,operations_projects,MMLU-ProX,C2,12,0
+prox-business-0296,finance_investment,MMLU-ProX,C1,,0
+prox-business-0297,marketing_sales,MMLU-ProX,C1,12,0
+prox-business-0298,operations_projects,MMLU-ProX,C2,,0
+prox-business-0300,operations_projects,MMLU-ProX,C2,21,0
+prox-business-0302,finance_investment,MMLU-ProX,C2,,0
+prox-business-0303,finance_investment,MMLU-ProX,C1,,0
+prox-business-0304,operations_projects,MMLU-ProX,C1,,0
+prox-business-0305,marketing_sales,MMLU-ProX,C1,,0
+prox-business-0317,finance_investment,MMLU-ProX,C1,,0
+prox-business-0319,finance_investment,MMLU-ProX,C2,,0
+prox-business-0320,finance_investment,MMLU-ProX,C1,,0
+prox-business-0321,strategy_decisions,MMLU-ProX,C1,21,0
+prox-business-0324,finance_investment,MMLU-ProX,C1,,0
+prox-business-0326,operations_projects,MMLU-ProX,C2,,0
+prox-business-0327,marketing_sales,MMLU-ProX,C1,,0
+prox-business-0328,operations_projects,MMLU-ProX,C1,,0
+prox-business-0329,finance_investment,MMLU-ProX,C2,21,0
+prox-business-0336,marketing_sales,MMLU-ProX,C2,12,0
+prox-business-0337,marketing_sales,MMLU-ProX,C1,,0
+prox-business-0339,people_organization,MMLU-ProX,C2,,0
+prox-business-0344,finance_investment,MMLU-ProX,C2,,0
+prox-business-0347,finance_investment,MMLU-ProX,C1,,0
+prox-business-0349,marketing_sales,MMLU-ProX,C2,,0
+prox-business-0350,finance_investment,MMLU-ProX,C2,,0
+prox-business-0351,people_organization,MMLU-ProX,C2,,0
+prox-business-0353,strategy_decisions,MMLU-ProX,C1,12,0
+prox-business-0354,finance_investment,MMLU-ProX,C2,,0
+prox-business-0356,operations_projects,MMLU-ProX,C1,12,0
+prox-business-0357,finance_investment,MMLU-ProX,C2,12,0
+prox-business-0358,marketing_sales,MMLU-ProX,C2,12,0
+prox-business-0368,finance_investment,MMLU-ProX,C1,,0
+prox-business-0369,strategy_decisions,MMLU-ProX,C1,12,0
+prox-business-0370,finance_investment,MMLU-ProX,C2,,0
+prox-business-0371,finance_investment,MMLU-ProX,C2,,0
+prox-business-0372,finance_investment,MMLU-ProX,C2,,0
+prox-business-0373,people_organization,MMLU-ProX,C1,21,0
+prox-business-0375,marketing_sales,MMLU-ProX,C1,12,0
+prox-business-0376,operations_projects,MMLU-ProX,C1,21,0
+prox-business-0379,operations_projects,MMLU-ProX,C1,21,0
+prox-business-0381,people_organization,MMLU-ProX,C1,12,0
+prox-business-0382,people_organization,MMLU-ProX,C1,,0
+prox-business-0383,marketing_sales,MMLU-ProX,C2,21,0
+prox-business-0385,operations_projects,MMLU-ProX,C1,12,0
+prox-business-0386,finance_investment,MMLU-ProX,C1,21,0
+prox-business-0388,finance_investment,MMLU-ProX,C2,,0
+prox-business-0390,finance_investment,MMLU-ProX,C1,,0
+prox-business-0393,marketing_sales,MMLU-ProX,C2,,0
+prox-business-0400,marketing_sales,MMLU-ProX,C1,,0
+prox-business-0402,operations_projects,MMLU-ProX,C1,12,0
+prox-business-0403,operations_projects,MMLU-ProX,C1,,0
+prox-business-0404,marketing_sales,MMLU-ProX,C1,,0
+prox-business-0406,people_organization,MMLU-ProX,C2,,0
+prox-business-0407,finance_investment,MMLU-ProX,C1,12,0
+prox-business-0412,finance_investment,MMLU-ProX,C1,21,0
+prox-business-0413,finance_investment,MMLU-ProX,C2,,0
+prox-business-0414,finance_investment,MMLU-ProX,C1,,0
+prox-business-0416,finance_investment,MMLU-ProX,C2,,0
+prox-business-0418,people_organization,MMLU-ProX,C2,,0
+prox-business-0419,finance_investment,MMLU-ProX,C2,21,0
+prox-business-0420,strategy_decisions,MMLU-ProX,C2,,0
+prox-business-0423,strategy_decisions,MMLU-ProX,C2,12,0
+prox-business-0424,operations_projects,MMLU-ProX,C2,21,0
+prox-business-0426,marketing_sales,MMLU-ProX,C1,21,0
+prox-business-0428,operations_projects,MMLU-ProX,C2,,0
+prox-business-0444,finance_investment,MMLU-ProX,C2,21,0
+prox-business-0446,finance_investment,MMLU-ProX,C2,,0
+prox-business-0447,finance_investment,MMLU-ProX,C2,,0
+prox-business-0448,finance_investment,MMLU-ProX,C1,21,0
+prox-business-0449,finance_investment,MMLU-ProX,C2,,0
+prox-business-0450,strategy_decisions,MMLU-ProX,C1,,0
+prox-business-0453,operations_projects,MMLU-ProX,C2,21,0
+prox-business-0454,people_organization,MMLU-ProX,C1,21,0
+prox-business-0455,marketing_sales,MMLU-ProX,C2,,0
+prox-business-0460,finance_investment,MMLU-ProX,C2,,0
+prox-business-0461,finance_investment,MMLU-ProX,C2,,0
+prox-business-0463,operations_projects,MMLU-ProX,C1,12,0
+prox-business-0465,strategy_decisions,MMLU-ProX,C1,21,0
+prox-business-0466,marketing_sales,MMLU-ProX,C1,21,0
+prox-business-0467,operations_projects,MMLU-ProX,C2,,0
+prox-business-0468,finance_investment,MMLU-ProX,C2,,0
+prox-business-0475,operations_projects,MMLU-ProX,C2,,0
+prox-business-0477,marketing_sales,MMLU-ProX,C2,,0
+prox-business-0479,marketing_sales,MMLU-ProX,C2,,0
+prox-business-0482,finance_investment,MMLU-ProX,C2,12,0
+prox-business-0484,finance_investment,MMLU-ProX,C2,21,0
+prox-business-0486,finance_investment,MMLU-ProX,C1,,0
+prox-business-0487,people_organization,MMLU-ProX,C2,12,0
+prox-business-0492,operations_projects,MMLU-ProX,C2,,0
+prox-business-0493,finance_investment,MMLU-ProX,C2,,0
+prox-business-0494,marketing_sales,MMLU-ProX,C2,,0
+prox-business-0508,finance_investment,MMLU-ProX,C1,,0
+prox-business-0509,finance_investment,MMLU-ProX,C1,,0
+prox-business-0510,finance_investment,MMLU-ProX,C1,,0
+prox-business-0513,finance_investment,MMLU-ProX,C2,,0
+prox-business-0515,finance_investment,MMLU-ProX,C1,12,0
+prox-business-0516,marketing_sales,MMLU-ProX,C2,,0
+prox-business-0517,finance_investment,MMLU-ProX,C1,,0
+prox-business-0520,strategy_decisions,MMLU-ProX,C1,,0
+prox-business-0521,finance_investment,MMLU-ProX,C2,21,0
+prox-business-0522,finance_investment,MMLU-ProX,C1,,0
+prox-business-0524,operations_projects,MMLU-ProX,C1,,0
+prox-business-0525,operations_projects,MMLU-ProX,C1,21,0
+prox-business-0526,finance_investment,MMLU-ProX,C1,,0
+prox-business-0529,marketing_sales,MMLU-ProX,C1,,0
+prox-business-0530,marketing_sales,MMLU-ProX,C1,,0
+prox-business-0533,finance_investment,MMLU-ProX,C2,21,0
+prox-business-0539,operations_projects,MMLU-ProX,C2,,0
+prox-business-0540,finance_investment,MMLU-ProX,C2,21,0
+prox-business-0541,marketing_sales,MMLU-ProX,C1,,0
+prox-business-0542,finance_investment,MMLU-ProX,C2,,0
+prox-business-0546,operations_projects,MMLU-ProX,C1,,0
+prox-business-0547,strategy_decisions,MMLU-ProX,C1,21,0
+prox-business-0550,operations_projects,MMLU-ProX,C2,12,0
+prox-business-0552,people_organization,MMLU-ProX,C1,21,0
+prox-business-0553,operations_projects,MMLU-ProX,C2,21,0
+prox-business-0557,strategy_decisions,MMLU-ProX,C2,21,0
+prox-business-0558,finance_investment,MMLU-ProX,C1,,0
+prox-business-0559,finance_investment,MMLU-ProX,C1,12,0
+prox-business-0562,marketing_sales,MMLU-ProX,C1,,0
+prox-business-0563,marketing_sales,MMLU-ProX,C2,21,0
+prox-business-0565,people_organization,MMLU-ProX,C2,,0
+prox-business-0574,finance_investment,MMLU-ProX,C1,,0
+prox-business-0575,finance_investment,MMLU-ProX,C1,,0
+prox-business-0576,finance_investment,MMLU-ProX,C1,12,0
+prox-business-0578,finance_investment,MMLU-ProX,C1,21,0
+prox-business-0579,finance_investment,MMLU-ProX,C1,,0
+prox-business-0580,strategy_decisions,MMLU-ProX,C2,,0
+prox-business-0581,finance_investment,MMLU-ProX,C2,12,0
+prox-business-0583,operations_projects,MMLU-ProX,C2,12,1
+prox-business-0584,finance_investment,MMLU-ProX,C2,21,0
+prox-business-0586,people_organization,MMLU-ProX,C2,,0
+prox-business-0589,finance_investment,MMLU-ProX,C1,12,1
+prox-business-0591,finance_investment,MMLU-ProX,C1,,0
+prox-business-0594,marketing_sales,MMLU-ProX,C2,,0
+prox-business-0596,strategy_decisions,MMLU-ProX,C1,,0
+prox-business-0597,finance_investment,MMLU-ProX,C2,,0
+prox-business-0598,strategy_decisions,MMLU-ProX,C2,12,0
+prox-business-0606,strategy_decisions,MMLU-ProX,C1,21,0
+prox-business-0609,finance_investment,MMLU-ProX,C1,,0
+prox-business-0614,finance_investment,MMLU-ProX,C1,12,0
+prox-business-0615,operations_projects,MMLU-ProX,C1,,0
+prox-business-0616,finance_investment,MMLU-ProX,C2,,0
+prox-business-0617,marketing_sales,MMLU-ProX,C1,21,0
+prox-business-0636,finance_investment,MMLU-ProX,C1,12,0
+prox-business-0640,finance_investment,MMLU-ProX,C2,,0
+prox-business-0643,operations_projects,MMLU-ProX,C1,,0
+prox-business-0644,finance_investment,MMLU-ProX,C1,,0
+prox-business-0646,marketing_sales,MMLU-ProX,C2,,0
+prox-business-0647,marketing_sales,MMLU-ProX,C2,,0
+prox-business-0650,finance_investment,MMLU-ProX,C1,,0
+prox-business-0651,finance_investment,MMLU-ProX,C2,,0
+prox-business-0652,operations_projects,MMLU-ProX,C1,21,0
+prox-business-0654,people_organization,MMLU-ProX,C1,,0
+prox-business-0656,finance_investment,MMLU-ProX,C2,,0
+prox-business-0657,finance_investment,MMLU-ProX,C1,21,0
+prox-business-0660,strategy_decisions,MMLU-ProX,C2,,0
+prox-business-0661,people_organization,MMLU-ProX,C2,12,0
+prox-business-0662,marketing_sales,MMLU-ProX,C1,,0
+prox-business-0664,finance_investment,MMLU-ProX,C1,12,0
+prox-business-0665,strategy_decisions,MMLU-ProX,C2,,0
+prox-business-0669,people_organization,MMLU-ProX,C1,,0
+prox-business-0671,people_organization,MMLU-ProX,C2,12,0
+prox-business-0672,finance_investment,MMLU-ProX,C1,21,0
+prox-business-0673,marketing_sales,MMLU-ProX,C1,21,0
+prox-business-0674,finance_investment,MMLU-ProX,C1,,0
+prox-business-0679,marketing_sales,MMLU-ProX,C1,,0
+prox-business-0680,operations_projects,MMLU-ProX,C2,12,0
+prox-business-0695,finance_investment,MMLU-ProX,C1,21,0
+prox-business-0696,strategy_decisions,MMLU-ProX,C2,12,0
+prox-business-0697,finance_investment,MMLU-ProX,C1,,0
+prox-business-0698,strategy_decisions,MMLU-ProX,C1,,0
+prox-business-0699,strategy_decisions,MMLU-ProX,C1,,0
+prox-business-0700,operations_projects,MMLU-ProX,C2,,0
+prox-business-0703,operations_projects,MMLU-ProX,C1,,0
+prox-business-0704,marketing_sales,MMLU-ProX,C2,,0
+prox-business-0708,marketing_sales,MMLU-ProX,C2,,0
+prox-business-0709,finance_investment,MMLU-ProX,C2,,0
+prox-business-0713,finance_investment,MMLU-ProX,C2,,0
+prox-business-0716,marketing_sales,MMLU-ProX,C1,,0
+prox-business-0717,strategy_decisions,MMLU-ProX,C1,,0
+prox-business-0718,operations_projects,MMLU-ProX,C2,12,0
+prox-business-0719,operations_projects,MMLU-ProX,C1,12,0
+prox-business-0720,marketing_sales,MMLU-ProX,C1,,0
+prox-business-0722,strategy_decisions,MMLU-ProX,C2,,0
+prox-business-0723,strategy_decisions,MMLU-ProX,C1,21,0
+prox-business-0727,strategy_decisions,MMLU-ProX,C2,,0
+prox-business-0728,marketing_sales,MMLU-ProX,C1,,0
+prox-business-0730,operations_projects,MMLU-ProX,C2,,0
+prox-business-0732,marketing_sales,MMLU-ProX,C2,21,0
+prox-business-0733,finance_investment,MMLU-ProX,C2,12,0
+prox-business-0738,finance_investment,MMLU-ProX,C2,,0
+prox-business-0740,people_organization,MMLU-ProX,C1,21,0
+prox-business-0742,strategy_decisions,MMLU-ProX,C2,21,0
+prox-business-0743,finance_investment,MMLU-ProX,C2,,0
+prox-business-0744,strategy_decisions,MMLU-ProX,C2,21,0
+prox-business-0745,marketing_sales,MMLU-ProX,C1,,0
+prox-business-0747,people_organization,MMLU-ProX,C2,21,0
+prox-business-0748,operations_projects,MMLU-ProX,C1,,0
+prox-business-0750,finance_investment,MMLU-ProX,C2,,0
+prox-business-0752,marketing_sales,MMLU-ProX,C1,,0
+prox-business-0768,finance_investment,MMLU-ProX,C1,,0
+prox-business-0770,strategy_decisions,MMLU-ProX,C1,,0
+prox-business-0771,finance_investment,MMLU-ProX,C2,,0
+prox-business-0775,finance_investment,MMLU-ProX,C2,,0
+prox-business-0776,finance_investment,MMLU-ProX,C2,,0
+prox-business-0777,marketing_sales,MMLU-ProX,C1,,0
+prox-business-0779,marketing_sales,MMLU-ProX,C2,,0
+prox-business-0781,marketing_sales,MMLU-ProX,C2,12,0
+prox-business-0786,finance_investment,MMLU-ProX,C2,,0
+prox-business-0787,finance_investment,MMLU-ProX,C2,,0
+prox-business-0788,operations_projects,MMLU-ProX,C2,21,0
+prox-business-0789,operations_projects,MMLU-ProX,C1,21,0
+prox-business-0792,people_organization,MMLU-ProX,C1,,0
+prox-business-0793,people_organization,MMLU-ProX,C2,,1
+prox-business-0794,finance_investment,MMLU-ProX,C2,,0
+prox-business-0795,finance_investment,MMLU-ProX,C2,21,0
+prox-business-0796,operations_projects,MMLU-ProX,C2,12,0
+prox-business-0800,marketing_sales,MMLU-ProX,C2,,0
+prox-business-0801,finance_investment,MMLU-ProX,C1,,0
+prox-business-0802,people_organization,MMLU-ProX,C1,,0
+prox-business-0804,finance_investment,MMLU-ProX,C2,,0
+prox-business-0805,strategy_decisions,MMLU-ProX,C1,,0
+prox-business-0807,marketing_sales,MMLU-ProX,C1,,0
+prox-business-0808,strategy_decisions,MMLU-ProX,C2,,0
+prox-business-0810,finance_investment,MMLU-ProX,C2,,0
+prox-business-0816,marketing_sales,MMLU-ProX,C1,,0
+prox-business-0818,people_organization,MMLU-ProX,C1,12,0
+prox-business-0821,marketing_sales,MMLU-ProX,C2,,0
+prox-business-0822,marketing_sales,MMLU-ProX,C2,,0
+prox-business-0832,strategy_decisions,MMLU-ProX,C2,,0
+prox-business-0833,finance_investment,MMLU-ProX,C1,,0
+prox-business-0835,finance_investment,MMLU-ProX,C1,,0
+prox-business-0837,people_organization,MMLU-ProX,C2,21,0
+prox-business-0838,operations_projects,MMLU-ProX,C1,21,0
+prox-business-0840,people_organization,MMLU-ProX,C2,12,0
+prox-business-0842,marketing_sales,MMLU-ProX,C1,,0
+prox-business-0843,people_organization,MMLU-ProX,C2,21,0
+prox-business-0844,finance_investment,MMLU-ProX,C2,12,0
+prox-business-0848,operations_projects,MMLU-ProX,C1,,0
+prox-business-0850,strategy_decisions,MMLU-ProX,C2,12,0
+prox-business-0851,finance_investment,MMLU-ProX,C1,,0
+prox-business-0852,finance_investment,MMLU-ProX,C1,,0
+prox-business-0853,operations_projects,MMLU-ProX,C2,21,0
+prox-business-0854,marketing_sales,MMLU-ProX,C2,,0
+prox-business-0856,people_organization,MMLU-ProX,C2,12,0
+prox-business-0857,strategy_decisions,MMLU-ProX,C2,21,0
+prox-business-0858,marketing_sales,MMLU-ProX,C2,,0
+prox-business-0859,operations_projects,MMLU-ProX,C1,21,0
+prox-business-0860,strategy_decisions,MMLU-ProX,C2,12,0
+prox-business-0862,operations_projects,MMLU-ProX,C1,,0
+prox-business-0863,strategy_decisions,MMLU-ProX,C2,,0
+prox-business-0865,finance_investment,MMLU-ProX,C2,,0

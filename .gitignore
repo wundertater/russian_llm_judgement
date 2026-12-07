@@ -1,0 +1,11 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+temp/
+Материалы/
+project/prepilot.json
+project/golden_prompts.md
+project/data/*.jsonl
+project/data/sources/*.jsonl
+
