@@ -97,4 +97,4 @@ python -X utf8 project/code/judge_experiment.py dry-run
 
 ## Лицензия
 
-Авторские Python-скрипты в `project/code/`, `analysis/` и `examples/` распространяются по [лицензии MIT](LICENSE). У внешних источников свои лицензионные условия. См. [лицензию исходного MMLU](project/data/sources/LICENSE-MMLU.txt), [архив переводов NLPCoreTeam](https://huggingface.co/datasets/NLPCoreTeam/mmlu_ru) и [карточку MMLU-ProX](https://huggingface.co/datasets/li-lab/MMLU-ProX#license).
+Распространяются по [лицензии MIT](LICENSE).
