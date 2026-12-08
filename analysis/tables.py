@@ -13,14 +13,17 @@ MODELS = ('Ultra','Lightning','Flash','Pro')
 KEY_AUDIT = 'mmlu-business_ethics-086'
 
 def candidate(label, order):
+    # A and B label positions. Compare choices using the candidate IDs C1 and C2.
     if not label:
         return None
     return 'C1' if (label == 'A') == (order == '12') else 'C2'
 
 def scores(a,b,y):
+    # Compare both repeated judgments with the opposite order on the same triple.
     return int(a == b), (int(a == y) + int(b == y)) / 2
 
 def bootstrap(values, meta):
+    # Resample whole task IDs within strata, preserving their language/temperature averages.
     grouped = defaultdict(list)
     for q in sorted(values):
         h,w = meta[q]
@@ -61,6 +64,7 @@ def calculate(groups, model, parser='strict', temp=None, ci=False):
         order=row['repeat_order']
         if not order:
             continue
+        # A complete triple needs both judgments in the repeated order and one in the other.
         opp='21' if order=='12' else '12'
         tri=[candidate(obs[o,i][parser],o) for o,i in ((order,'0'),(order,'1'),(opp,'0'))]
         a['planned_triples']+=1
@@ -72,6 +76,7 @@ def calculate(groups, model, parser='strict', temp=None, ci=False):
         bounds[1]+=weight*max(possibilities)
         bounds[2]+=weight
     denominator=sum(meta[q][1] for q in values)
+    # Average within each task first so tasks with more valid triples do not get extra weight.
     estimates=[sum(mean(x[i] for x in observations)*meta[q][1] for q,observations in values.items())/denominator for i in (0,1)]
     cr,rr=estimates
     report=dict(counts=dict(a),strict_or_parsed_rate=a['valid']/a['calls'],accuracy=a['correct']/a['calls'],
