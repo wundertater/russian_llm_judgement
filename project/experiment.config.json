@@ -1,0 +1,46 @@
+{
+  "protocol_version": "1.0",
+  "seeds": {
+    "main_sample": 2026120601,
+    "main_schedule": 2026120602,
+    "drift_sample": 2026120603,
+    "pilot_sample": 2026120604,
+    "pilot_schedule": 2026120605,
+    "preview": 2026120606
+  },
+  "pilot_per_category": 8,
+  "providers": {
+    "sber": {
+      "parallelism": 1, "min_interval_seconds": 0.2, "timeout_seconds": 75,
+      "max_attempts": 3, "retry_base_seconds": 2, "max_retry_delay_seconds": 120,
+      "consecutive_error_limit": 6, "window_429_seconds": 120, "window_429_limit": 4,
+      "circuit_cooldown_seconds": 120
+    },
+    "yandex": {
+      "parallelism": 4, "min_interval_seconds": 0.25, "timeout_seconds": 90,
+      "max_attempts": 3, "retry_base_seconds": 2, "max_retry_delay_seconds": 120,
+      "consecutive_error_limit": 6, "window_429_seconds": 120, "window_429_limit": 4,
+      "circuit_cooldown_seconds": 120,
+      "flash_input_tokens_per_minute": 512000
+    }
+  },
+  "pricing": {
+    "currency": "RUB",
+    "date_msk": "2026-12-06",
+    "sber": "Freemium, при доступном остатке пакета. Пакет списания Lightning требует сверки в кабинете.",
+    "sources": [
+      "https://developers.sber.ru/docs/ru/gigachat/tariffs/individual-tariffs",
+      "https://aistudio.yandex.ru/ru/docs/ai-studio/pricing"
+    ],
+    "rates_per_1000": {
+      "GigaChat-3-Ultra": {"input": "0", "cached_input": "0", "output": "0"},
+      "GigaChat-3-Lightning": {"input": "0", "cached_input": "0", "output": "0"},
+      "yandexgpt-5-pro": {"input": "1.20", "cached_input": "1.20", "output": "1.20"},
+      "aliceai-llm-flash": {"input": "0.10", "cached_input": "0.025", "output": "0.20"}
+    },
+    "forecast_chars_per_input_token": 2.5,
+    "forecast_input_overhead": 32,
+    "forecast_output_tokens_without_pilot": 16,
+    "budget_input_byte_overhead": 128
+  }
+}

@@ -34,10 +34,12 @@ python -X utf8 analysis/tables.py
 
 ### Собрать входные данные и план эксперимента
 
-Для загрузки опубликованных вопросов нужен доступ к Hugging Face и пакет `pyarrow`. Скрипт загружает источники по зафиксированным ревизиям и сверяет контрольные суммы. Сборка данных, тесты и подготовка плана выполняются локально.
+Для подготовки исходных данных из Hugging Face нужен доступ к сети. Единственная внешняя зависимость указана в [requirements.txt](requirements.txt). Пакет `pyarrow` читает файлы MMLU-ProX в формате Parquet. Скрипт `prepare_sources.py` загружает зафиксированные версии источников и сверяет их контрольные суммы.
+
+Если в `project/data/sources/` уже есть проверенные файлы `mmlu.jsonl` и `mmlu-prox-business.jsonl`, можно начать с `build_datasets.py`. Сборка из этих файлов, тесты и подготовка плана используют стандартную библиотеку Python.
 
 ```bash
-python -m pip install pyarrow
+python -m pip install -r requirements.txt
 python -X utf8 project/code/prepare_sources.py
 python -X utf8 project/code/build_datasets.py
 python -X utf8 project/code/build_datasets.py --check

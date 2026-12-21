@@ -1,4 +1,8 @@
-"""Run the published Python examples against their reference test cases."""
+"""Проверяет авторские задачи по программированию без сети и ключей API.
+
+Можно указать имя одной задачи, вывести их список с --list или проверить весь набор.
+"""
+
 
 import argparse
 from pathlib import Path
@@ -11,6 +15,7 @@ from programming_tasks import TASKS
 
 
 def main():
+    """Запускает обе реализации на одних входах и возвращает код 1 при нарушении условий проверки."""
     parser = argparse.ArgumentParser(description="Проверка авторских задач на Python без API.")
     tasks = {item["key"]: item for item in TASKS}
     parser.add_argument("task", nargs="?", help="имя задачи, например supplier_quote")
@@ -33,6 +38,7 @@ def main():
         incorrect = sum(execute(task["incorrect"], case) for case in cases)
         print(f'{task["key"]}: эталон {correct}/{total}, вариант с ошибкой {incorrect}/{total}')
         total_cases += total
+        # Один тест должен выявлять ошибку, а другой должен проходить на обеих реализациях.
         errors += correct != total or incorrect in (0, total)
     print(f"Задач: {len(selected)}, контрольных входов: {total_cases}, нарушений: {errors}")
     return int(errors > 0)
